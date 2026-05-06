@@ -1,0 +1,49 @@
+﻿/* =============================================
+   JUST HABIBI — BOUNCE ANIMATIONS
+   Добавете СЛЕД responsive.css в <head>
+   <link rel="stylesheet" href="animations.css">
+   ============================================= */
+
+/* ── Начално скрито състояние ── */
+.jh-hidden {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ── Видимо състояние (добавя се от JS) ── */
+.jh-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-content h1.jh-hidden {
+    transform: translateY(-50px);
+    transition: opacity 2s ease, transform 2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.habibi-avatar-container.jh-hidden {
+    transform: translateY(60px);
+    transition: opacity 2s ease, transform 2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+/* ── Карти — средно отскачане ── */
+.social-card.jh-hidden,
+.service-card.jh-hidden,
+.partner-link.jh-hidden {
+    transform: translateY(-25px);
+}
+
+/* ── По-деликатни елементи ── */
+.contact-form.jh-hidden,
+.editorial-segment.jh-hidden {
+    transform: translateY(-20px);
+}
+
+/* ── Accessibility ── */
+@media (prefers-reduced-motion: reduce) {
+    .jh-hidden {
+        opacity: 0;
+        transform: none;
+        transition: opacity 0.6s ease;
+    }
+}

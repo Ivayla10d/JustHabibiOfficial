@@ -1,0 +1,341 @@
+﻿<!DOCTY
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUSTHABIBI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animationD.css">
+    <link rel="stylesheet" href="responsive.css">  
+    <link rel="icon" type="image/png" href="img/logoBG.png">
+    <!-- 1. Библиотеката на EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- 2. Твоят Public Key -->
+    <script type="text/javascript">
+        (function () {
+            emailjs.init("fQwWatcqZqniVtXwK"); // Сложи твоя ключ тук
+        })();
+    </script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo"><img src="img/nameBG.png" height="80" /></div>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Начало</a></li>
+                <li><a href="#about">За мен</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#partners">Партньори</a></li>
+                <li><a href="blog.html" target="_blank">Блог</a></li>
+                <li><a href="#contact" class="nav-btn">Контакт</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+
+            <h1>JUST <span class="gold-text">HABIBI</span></h1>
+            <div class="divider"></div>
+            <p>
+                Добре дошли хабибита– вашето място за професионална
+                поддръжка на социални мрежи и инфлуенсър маркетинг.
+                <br />
+                Ние изграждаме присъствие,
+                което вдъхновява доверие и генерира
+                реални продажби.
+            </p>
+
+        </div>
+        <div class="habibi-avatar-container">
+            <!-- Чат балончето -->
+            <div class="chat-bubble">
+                Здравей! 👋
+            </div>
+            <!-- Самото човече (image_0.png) -->
+            <img src="img/avatar.png" alt="Habibi Assistant" class="habibi-avatar">
+        </div>
+    </header>
+
+    <section id="social-media" class="social-section">
+        <div class="container">
+            <h2 class="section-title text-center">Последвайте <span class="gold-text">Habibi</span></h2>
+            <div class="social-grid">
+
+                <!-- Instagram -->
+                <div class="social-card">
+                    <div class="card-badge">DAILY</div>
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" class="social-logo">
+                    </div>
+                    <h3>INSTAGRAM</h3>
+                    <p class="username">@just.habibi</p>
+                    <p class="description">Живот в кадри. Последвайте ни за ексклузивни задкулисни моменти.</p>
+                    <a href="https://www.instagram.com/just.habibi.official/" class="follow-link">ПОСЛЕДВАЙ СЕГА <span class="arrow">→</span></a>
+                </div>
+
+                <!-- TikTok -->
+                <div class="social-card">
+                    <div class="card-badge">TRENDS</div>
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tiktok.svg" alt="TikTok" class="social-logo">
+                    </div>
+                    <h3>TIKTOK</h3>
+                    <p class="username">@just.habibi.official</p>
+                    <p class="description">Динамично съдържание и тенденции за вашия бизнес растеж.</p>
+                    <a href="https://www.tiktok.com/@just.habibi.official" class="follow-link">ПОСЛЕДВАЙ СЕГА <span class="arrow">→</span></a>
+                </div>
+
+                <!-- Threads -->
+                <div class="social-card">
+                    <div class="card-badge">NEW</div>
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/threads.svg" alt="Threads" class="social-logo">
+                    </div>
+                    <h3>THREADS</h3>
+                    <p class="username">@just.habibi</p>
+                    <p class="description">Мисли в реално време. Мястото за нашите най-бързи ъпдейти.</p>
+                    <a href="https://www.threads.com/@just.habibi.official" class="follow-link">ПОСЛЕДВАЙ СЕГА <span class="arrow">→</span></a>
+                </div>
+
+                <!-- Facebook -->
+                <div class="social-card">
+                    <div class="card-badge">COMMUNITY</div>
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook" class="social-logo">
+                    </div>
+                    <h3>FACEBOOK</h3>
+                    <p class="username">Just Habibi</p>
+                    <p class="description">Професионални статии и съвети за вашия онлайн бизнес.</p>
+                    <a href="https://www.facebook.com/Just.Habibi.Official/" class="follow-link">ПОСЛЕДВАЙ СЕГА <span class="arrow">→</span></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <div class="image-box">
+                    <img src="img/ph1.jpg" alt="Just Habibi Team">
+                    <div class="gold-border"></div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h4 class="gold-text">КОИ СМЕ НИЕ?</h4>
+                <h2 class="section-title">Иновативни дигитални <span class="gold-text">авантюристи</span></h2>
+
+                <p class="about-description">
+                    Стартирахме <strong>Just.Habibi</strong> като проект на смели визионери. Днес сме твоята „one-stop shop“ дестинация за поддръжка и развитие на брандове, които искат да бъдат крачка пред останалите. Водени сме от креативност, стратегия и реални резултати.
+                </p>
+
+                <div class="team-info">
+                    <p>Екипът ни се състои от професионалисти в <strong>меме маркетинга</strong>, графичния дизайн, видео съдържанието и дигиталната поддръжка. Не просто създаваме постове – ние гарантираме, че нуждите на твоя бизнес ще бъдат посрещнати навреме, с прецизност и характер.</p>
+                </div>
+
+                <div class="about-focus">
+                    <span class="focus-label">Нашият фокус:</span>
+                    <span class="focus-value">Висококачествени услуги</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title text-center">Нашите <span class="gold-text">Услуги</span></h2>
+            <p class="section-subtitle">Персонализирани решения за вашето цифрово присъствие</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3>Social Media Management</h3>
+                    <p>Поддръжка на социални мрежи и уеб сайт, Дигитален маркетинг и оптимизация.</p>
+                    <ul class="service-list">
+                        <li><span class="gold-text">●</span> Стратегическо планиране</li>
+                        <li><span class="gold-text">●</span> Криейтив и продукция</li>
+                        <li><span class="gold-text">●</span> Администриран е</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-number">02</div>
+                    <h3>Инфлуенсър Маркетинг</h3>
+                    <p>Изграждане на мост между вашия бизнес и най-влиятелните личности в мрежата.</p>
+                    <ul class="service-list">
+                        <li><span class="gold-text">●</span> брифинг</li>
+                        <li><span class="gold-text">●</span> Създаване на съдържание</li>
+                        <li><span class="gold-text">●</span> Провеждане на кампания</li>
+                        <li><span class="gold-text">●</span> Резултати и отчетност</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3>
+                        Community Management (Управление на
+                        коментари)
+                    </h3>
+                    <p>Превръщаме коментарите ти в лоялна общност.</p>
+                    <ul class="service-list">
+                        <li><span class="gold-text">●</span> Активни отговори – От случайните посетители в лоялни фенове. </li>
+                        <li><span class="gold-text">●</span> Модерация – Пълен контрол над съдържанието и защита от спам и негативизъм. </li>
+                        <li><span class="gold-text">●</span> Ангажираност – Провокираме интерес и дискусии, които алгоритмите обожават.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="habibi-editorial">
+        <div class="container">
+            <!-- Блок 1: SMM -->
+            <div class="editorial-segment">
+                <div class="ed-header">
+                    <span class="ed-num">01</span>
+                    <h2 class="ed-question">Защо да избереш Just.Habibi за <span class="gold-text">Social Media Management?</span></h2>
+                </div>
+                <div class="ed-content">
+                    <p><strong>От последователи към клиенти</strong> – Превръщаме присъствието ти в социалните мрежи в работещ инструмент за продажби.</p>
+                    <p><strong>Viral съдържание</strong> – Спираме скролването с креативни Reels, дизайн и хумор, които отличават бранда ти.</p>
+                    <p><strong>Пълно обслужване</strong> – Поемаме всичко: от стратегията и постовете до коментарите. Ти почиваш, ние движим фийда.</p>
+                    <p class="ed-slogan">Just.Habibi – правим бранда ти забележим!</p>
+                </div>
+            </div>
+
+            <!-- Блок 2: Инфлуенсър -->
+            <div class="editorial-segment ed-right">
+                <div class="ed-header">
+                    <span class="ed-num">02</span>
+                    <h2 class="ed-question">Защо да избереш Just.Habibi за <span class="gold-text">инфлуенсър маркетинг кампанията си?</span></h2>
+                </div>
+                <div class="ed-content">
+                    <p>Превърни бранда си във viral сензация с автентичност и хумор. Защо да ни се довериш?</p>
+                    <p><strong>Viral меме култура</strong> – Заменяме досадните реклами със съдържание, което хората споделят сами. Твоят продукт става част от тренда.</p>
+                    <p><strong>Лоялна общност</strong> – Не сме просто страница, а общност. Последователите ни ни вярват, а това доверие се пренася директно върху твоя бранд.</p>
+                    <p><strong>Алгоритмична креативност</strong> – Знаем как да „хакнем“ фийда. Чрез персонализирани Reels и сторита правим така, че всички да говорят за теб.</p>
+                </div>
+            </div>
+
+            <!-- Блок 3: Community -->
+            <div class="editorial-segment">
+                <div class="ed-header">
+                    <span class="ed-num">03</span>
+                    <h2 class="ed-question">Защо да избереш Just.Habibi за <span class="gold-text">Community Management?</span></h2>
+                </div>
+                <div class="ed-content">
+                    <h3 class="ed-voice">Just.Habibi – ние даваме глас на твоя бранд!</h3>
+                    <div class="ed-footer">
+                        <p>Готов ли си да превземем мрежата?</p>
+                        <a href="#contact" class="ed-cta">Пиши на Just.Habibi сега!</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="partners" class="partners-section">
+        <div class="container">
+            <h2 class="section-title text-center">Довериха се на <span class="gold-text">Habibi</span></h2>
+            <div class="partners-grid">
+                <a href="https://www.trendyol.com/bg?countryCode=BG&storefrontId=12&language=bg&gads=true&tyutm_source=google&tyutm_medium=cpc&tyutm_campaign=r:eu_c:bg_p:acq_ca:all_ch:ggl_t:pmax_os:wa_a:all_o:trx_css:feed_high_session_7K-for-AI-image-raw&isInstallPDP=true&medium=digital&gad_source=1&gad_campaignid=23295207797&gbraid=0AAAAAC4iUIzvLPPnPZAeDMY9Ycr_LXHPP&gclid=CjwKCAjwtcHPBhADEiwAWo3sJtH7llZojmsAOJOckJXhrj59bqGG_8VYA-YrgQsK9G535lgyGzNpSxoCgtkQAvD_BwE" target="_blank" class="partner-link">
+                    <img src="img/trendyol.png" alt="Partner 1">
+                </a>
+                <a href="https://adscout.io/partners-list?nudgeRef=Radostna" target="_blank" class="partner-link">
+                    <img src="img/adscout.png" alt="Partner 2">
+                </a>
+                <a href="https://izdavam.com/bg/book/Vtyrsenenaistinskatalyubov/6077?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnt2hzZDMlQR_LKwAvV-Ulxanw-ijnpo_qgWLGJb641NJrIB5rXzCMYN95erU_aem_5e1ggBRjmj9SQikueLvsKQ" target="_blank" class="partner-link">
+                    <img src="img/izdavam.png" alt="Partner 3">
+                </a>
+                <a href="https://www.zoomania.bg/" target="_blank" class="partner-link">
+                    <img src="img/zoomania.png" alt="Partner 4">
+                </a>
+                <a href="https://cashway.bg/" target="_blank" class="partner-link">
+                    <img src="img/cashway.png" alt="Partner 5">
+                </a>
+                <a href="https://balkanecommerce.com/" target="_blank" class="partner-link">
+                    <img src="img/balkanecommerc.png" alt="Partner 6">
+                </a>
+                <a href="https://skyvision.bg/" target="_blank" class="partner-link">
+                    <img src="img/skyvision.png" alt="Partner 7">
+                </a>
+                <a href="https://artvent.bg/" target="_blank" class="partner-link">
+                    <img src="img/artvent.png" alt="Partner 8">
+                </a>
+                <a href="https://keystars.com/keyportal" target="_blank" class="partner-link">
+                    <img src="img/keystars.png" alt="Partner 8">
+                </a>
+                <a href="https://gzone.bg/" target="_blank" class="partner-link">
+                    <img src="img/gzone.png" alt="Partner 8">
+                </a>
+                <a href="https://newtvgeneration.com/" target="_blank" class="partner-link">
+                    <img src="img/newtvgeneration.png" alt="Partner 8">
+                </a>
+                <a href="https://www.kreatory.com/creator" target="_blank" class="partner-link">
+                    <img src="img/kreatory.png" alt="Partner 8">
+                </a>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!--///////////////////////////////////////////////////////-->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h2 class="section-title">Свържете се с <span class="gold-text">Habibi</span></h2>
+                <p>Готови ли сте да трансформирате социалните си мрежи?</p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="user_name">Вашето име</label>
+                        <input type="text" name="user_name" id="user_name" placeholder="Хабиби Хабиби" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="user_email">Вашият имейл</label>
+                        <input type="email" name="user_email" id="user_email" placeholder="example@mail.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Вашето съобщение</label>
+                    <textarea name="message" id="message" placeholder="Разкажете ни за вашия проект..." required></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn-gold">ИЗПРАТИ СЪОБЩЕНИЕТО</button>
+                <p id="form-status" class="status-msg"></p>
+            </form>
+        </div>
+    </section>
+    <!--///////////////////////////////////////////////////////////-->
+
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <p>&copy; 2026 Всички права запазени.</p>
+            <div class="social-icons">
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+
+</body>
+
+</html>

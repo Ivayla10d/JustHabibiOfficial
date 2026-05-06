@@ -1,0 +1,998 @@
+﻿/* Променливи за цветове */
+:root {
+    --gold: #C5A059;
+    --dark-gold: #A68043;
+    --black: #1A1A1A;
+    --white: #FFFFFF;
+    --light-gray: #F9F9F9;
+    --transition: all 0.4s ease;
+}
+
+/* Основни настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--black);
+    line-height: 1.7;
+    background: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.4)), url('img/bgIMG.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.gold-text {
+    color: var(--gold);
+}
+
+/* Навигация*/
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #ceb163;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+    .logo span {
+        color: var(--gold);
+    }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+    .nav-links li {
+        margin-left: 35px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: var(--black);
+        font-size: 13px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: var(--transition);
+    }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+.nav-btn {
+    border: 1px solid var(--gold);
+    padding: 10px 20px;
+    transition: var(--transition) !important;
+}
+
+    .nav-btn:hover {
+        background: var(--gold);
+        color: var(--white) !important;
+    }
+
+/* Hero Секция */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(5rem, 12vw, 9rem);
+    margin: 20px 0;
+    letter-spacing: 3px;
+}
+
+.hero-content h4 {
+    letter-spacing: 4px;
+    font-size: 52px;
+    font-weight: 400;
+}
+.hero-content p {
+    font-size: 20px
+}
+
+.divider {
+    width: 80px;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+.btn-gold {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 40px;
+    background: var(--black);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+    .btn-gold:hover {
+        background: var(--gold);
+        transform: translateY(-3px);
+    }
+
+/* Секция За мен (Responsive Grid) */
+.about {
+    padding: 100px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.image-box {
+    position: relative;
+}
+
+    .image-box img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+.gold-border {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100%;
+    height: 100%;
+    border: 10px solid var(--gold);
+    z-index: -1;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.features {
+    list-style: none;
+    margin-top: 25px;
+}
+
+    .features li {
+        margin-bottom: 10px;
+        font-weight: 500;
+    }
+
+/* Футър */
+.footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* МОБИЛНА ВЕРСИЯ (RESPONSIVE)*/
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .features {
+        display: inline-block;
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 80px;
+        flex-direction: column;
+        background: var(--white);
+        width: 100%;
+        height: calc(100vh - 80px);
+        text-align: center;
+        transition: 0.5s;
+    }
+
+        .nav-links.active {
+            right: 0;
+        }
+
+        .nav-links li {
+            margin: 25px 0;
+        }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px;
+        background: var(--black);
+        transition: 0.4s;
+    }
+
+    /*     Анимация на бутона */
+    #mobile-menu.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    #mobile-menu.is-active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+/* --- СЕКЦИЯ СОЦИАЛНИ МРЕЖИ --- */
+.social-section {
+    height: 100vh;
+    padding: 10% 0;
+    text-align: center;
+}
+
+.social-grid {
+    display: grid;
+    /* Фиксирани 4 колони на десктоп*/
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/*
+ Стил на картите - Glassmorphism */
+.social-card {
+    background-color: rgba(213, 184, 119, 0.7); /*Твоят цвят #d5b877 с прозрачност */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 40px 20px;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+    /*     Всички текстове в картата са черни */
+    .social-card h3,
+    .social-card .username,
+    .social-card .description,
+    .social-card .follow-link {
+        color: #1a1a1a !important;
+        text-decoration: none;
+    }
+
+    /*  Glow ефект при Hover */
+    .social-card:hover {
+        transform: translateY(-12px) scale(1.02);
+        background-color: rgba(213, 184, 119, 0.9);
+        box-shadow: 0 10px 40px rgba(213, 184, 119, 0.5), 0 0 20px rgba(213, 184, 119, 0.2);
+        border-color: rgba(255, 255, 255, 0.5);
+    }
+
+/*Детайли на картата */
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.social-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.username {
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 9px;
+    font-weight: 800;
+    padding: 4px 10px;
+    background: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.follow-link {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 3px;
+    margin-top: auto;
+    Бутонът отива най-отдолу
+}
+
+/*--- АДАПТИВНОСТ (MOBILE) --- */
+
+/* Таблет (2х2) */
+@media (max-width: 1024px) {
+    .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*Телефон (1 под друга) */
+@media (max-width: 600px) {
+    .social-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .social-card {
+        padding: 35px 20px;
+    }
+}
+/*Стил за оригиналните лога */
+.social-logo {
+    width: 40px;
+    /*Размер на логото*/ height: 40px;
+    margin-bottom: 10px;
+    /*Този филтър прави SVG логото напълно черно, за да пасне на твоя дизайн*/
+    filter: brightness(0);
+    transition: transform 0.3s ease;
+}
+
+.social-card:hover .social-logo {
+    transform: scale(1.1); /* Леко пулсиране на логото при hover*/
+}
+
+.card-icon {
+    height: 60px; /* Фиксирана височина на контейнера за икони за подравняване */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- HABIBI АВАТАР И ИНТЕРАКЦИЯ --- 
+
+ Контейнерът - позиционира всичко в долния ляв ъгъл */
+.habibi-avatar-container {
+    position: absolute;
+    bottom: 5%; /*Малко под края на секцията, за да изглежда, че излиза оттам*/
+    left: 20px; /* Разстояние от ляво */
+    z-index: 100; /*За да е над всичко останало */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*Центрира балончето над човечето */
+    cursor: pointer;
+}
+
+/*Стил на човечето (изображението) */
+.habibi-avatar {
+    height: 300px; /* Регулирайте височината, за да пасне на дизайна*/
+    width: auto;
+    display: block;
+    transition: var(--transition);
+}
+
+/*Анимация при hover на контейнера: Човечето се движи */
+.habibi-avatar-container:hover .habibi-avatar {
+    transform: scale(1.05);
+}
+/*Леко уголемяване за ефект 
+*/
+
+/*--- ЧАТ БАЛОНЧЕТО --- */
+
+.chat-bubble {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px; /*  Разстояние над човечето 
+     Скриване по подразбиране */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px); /*Леко отместване надолу 
+     Плавни преходи */
+    transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.4s ease;
+    /*   Сянка за дълбочина */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+    /* Малката стрелкичка на балончето */
+    .chat-bubble::after {
+        content: '';
+        position: absolute;
+        bottom: -8px;
+        Позиция left: 50%;
+        transform: translateX(-50%);
+        border-width: 8px 8px 0 8px; /*Триъгълна форма */
+        border-style: solid;
+        border-color: var(--black) transparent transparent transparent;
+    }
+
+/* ПОКАЗВАНЕ НА БАЛОНЧЕТО при hover на контейнера*/
+.habibi-avatar-container:hover .chat-bubble {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0); /*Връщане в оригинална позиция */
+}
+
+/* --- CSS АНИМАЦИЯ НА МАХАНЕ (WAVING) --- */
+
+/* Дефиниране на анимацията: променя ротацията */
+@keyframes waveHand {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(5deg);
+    }
+
+    75% {
+        transform: rotate(-3deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/*ПРИЛАГАНЕ НА АНИМАЦИЯТА при hover */
+.habibi-avatar-container:hover .habibi-avatar {
+    Точката, около която ще се върти: около рамото/лакътя на изображението transform-origin: 75% 65%;
+    Прилагане на анимацията за 'waveHand' animation: waveHand 1.5s ease-in-out infinite;
+    Безкрайно повторение при hover
+}
+
+
+
+
+/* --- СТИЛОВЕ ЗА КОНТАКТНАТА ФОРМА --- */
+
+.contact-section {
+    padding: 120px 0;
+    /*Леко затъмняваме фоновата секция за по-добър контраст с формата */
+    background: rgba(0, 0, 0, 0.02);
+    height: 120vh;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+    /* По-наситен златист фон с по-малко прозрачност */
+    background: rgba(213, 184, 119, 0.18);
+    padding: 50px;
+    border-radius: 30px;
+    backdrop-filter: blur(20px);
+    /* По-тъмна и дебела рамка (използваме основното златно) */
+    border: 2px solid rgba(166, 128, 67, 0.5);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+        font-weight: 700; /*Малко по-плътен текст */
+        color: #1a1a1a;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 15px;
+        /*  Инпутите остават светли, за да са четими */
+        background: rgba(255, 255, 255, 0.9);
+        /* Фина тъмна рамка за самите полета */
+        border: 1px solid rgba(166, 128, 67, 0.2);
+        border-radius: 12px;
+        font-family: 'Montserrat', sans-serif;
+        transition: all 0.3s ease;
+    }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: #fff;
+            box-shadow: 0 0 15px rgba(197, 160, 89, 0.2);
+        }
+
+    .form-group textarea {
+        height: 150px;
+        resize: none;
+    }
+
+.status-msg {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Адаптивност */
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 30px;
+        margin: 0 15px; /* Малко отстояние от краищата на мобилни устройства */
+    }
+}
+
+
+
+.services-section {
+    padding: 100px 0;
+    text-align: center;
+    height: 100vh;
+}
+
+.section-subtitle {
+    margin-bottom: 50px;
+    opacity: 0.7;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 50px 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(197, 160, 89, 0.2);
+    text-align: left;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Номерацията в ъгъла */
+.service-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    font-weight: 700;
+    color: rgba(197, 160, 89, 0.1);
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: var(--black);
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+}
+
+    .service-list li {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+/*Ефект при посочване */
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 40px rgba(197, 160, 89, 0.1);
+}
+
+/*Акцент върху средната карта*/
+.service-card.featured {
+    background: var(--black);
+    color: var(--white);
+}
+
+    .service-card.featured h3,
+    .service-card.featured p {
+        color: var(--white);
+    }
+
+    .service-card.featured .service-number {
+        color: rgba(197, 160, 89, 0.2);
+    }
+
+
+
+
+
+
+
+
+
+
+.habibi-editorial {
+    padding: 100px 0;
+    background: transparent; /* Използва фона на сайта ти */
+}
+
+.editorial-segment {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin-bottom: 80px;
+    position: relative;
+}
+
+    .editorial-segment.ed-right {
+        margin-left: auto;
+        text-align: right;
+    }
+
+.ed-header {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.ed-right .ed-header {
+    flex-direction: row-reverse;
+}
+
+.ed-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: rgba(197, 160, 89, 0.3); /* Полупрозрачно златно */
+    font-weight: 900;
+}
+
+.ed-question {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px; /* Намален размер */
+    line-height: 1.2;
+    color: var(--black);
+}
+
+.ed-content {
+    padding-left: 55px;
+}
+
+.ed-right .ed-content {
+    padding-left: 0;
+    padding-right: 55px;
+}
+
+.ed-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.ed-content strong {
+    color: var(--black);
+    font-weight: 700;
+}
+
+.ed-slogan {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 13px !important;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-top: 20px;
+}
+
+.ed-voice {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--black);
+    margin-bottom: 20px;
+}
+
+.ed-footer {
+    margin-top: 30px;
+    border-top: 1px solid var(--gold);
+    padding-top: 20px;
+    display: inline-block;
+}
+
+.ed-cta {
+    font-size: 18px;
+    font-weight: 900;
+    text-decoration: none;
+    color: var(--black);
+    border-bottom: 2px solid var(--gold);
+    transition: 0.3s;
+}
+
+    .ed-cta:hover {
+        color: var(--gold);
+    }
+
+/* Мобилна версия */
+@media (max-width: 768px) {
+    .ed-content, .ed-right .ed-content {
+        padding: 0;
+    }
+
+    .ed-question {
+        font-size: 22px;
+    }
+
+    .editorial-segment.ed-right {
+        text-align: left;
+    }
+
+    .ed-right .ed-header {
+        flex-direction: row;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.partners-section {
+    margin-top: 2%;
+    padding: 100px;
+    background-color: rgba(255, 253, 240, 0.4);
+
+}
+
+.partners-grid {
+    display: grid;
+    /*   Точно 4 колони на десктоп */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    align-items: center;
+    justify-items: center;
+    margin-top: 40px;
+}
+
+.partner-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%; /*Фиксирана височина за подравняване на логата */
+    filter: grayscale(100%); /* Прави логата черно-бели */
+    opacity: 0.6;
+    transition: all 0.4s ease;
+}
+
+    .partner-link img {
+        max-width: 150%; /*Максимална ширина на логото */
+        max-height: 100%; /*  Максимална височина */
+        object-fit: contain; /* Запазва пропорциите */
+    }
+
+/*Ефект при посочване*/
+.partner-link:hover {
+    filter: grayscale(0%); /*Връща оригиналните цветове */
+    opacity: 1;
+    transform: scale(1.05); /*  Леко уголемяване */
+}
+
+/*Адаптивност */
+@media (max-width: 992px) {
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr); /*2 на ред за таблет */
+    }
+}
+
+@media (max-width: 480px) {
+    .partners-grid {
+        grid-template-columns: 1fr; /*1 на ред за телефон */
+        gap: 20px;
+    }
+
+    .partner-link {
+        height: 80px;
+    }
+}
+
+
+/* Допълнителни стилове за About текста */
+.about-text h4 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.about-description {
+    font-size: 17px;
+    color: var(--black);
+    margin-bottom: 25px;
+    position: relative;
+    padding-left: 20px;
+    border-left: 3px solid var(--gold); /* Златна линия отстрани за стил */
+}
+
+.team-info {
+    background: rgba(197, 160, 89, 0.05); /* Много лек златист фон */
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+    .team-info strong {
+        color: var(--dark-gold);
+    }
+
+.about-focus {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.focus-label {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.focus-value {
+    background: var(--black);
+    color: var(--white);
+    padding: 5px 15px;
+    font-size: 13px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+    .focus-value:hover {
+        background: var(--gold);
+    }
+
+/* Оптимизация на заглавието */
+.section-title {
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+/* Футър */
+.footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
